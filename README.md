@@ -30,16 +30,17 @@ Busco oportunidades como **Desenvolvedora Júnior ou Trainee**, em modelo remoto
 
 ---
 
-## 📌 Projetos em destaque
+## 📌 Projetos
 
-- **Conversor CSV → JSON**  
-  Projeto autoral desenvolvido para transformar dados em informação, aplicando manipulação de dados e organização de código em JavaScript.
+| Projeto | Status |
+|-------|--------|
+| **Conversor CSV → JSON** | ✅ Concluído |
+| **Jogo da Velha** | ✅ Concluído |
+| **Cifra de César** | ✅ Concluído |
+| **Projeto em Node.js** | 🚧 Em desenvolvimento |
+| **Estudos em JavaScript** | 📘 Em evolução |
 
-- **Jogo da Velha**  
-  Aplicação desenvolvida para praticar lógica, controle de estado e interação com o DOM.
-
-- **Cifra de César**  
-  Projeto focado em lógica, strings e estruturação de funções em JavaScript.
+> Os projetos concluídos focam na aplicação prática de conceitos estudados, enquanto os projetos em desenvolvimento representam minha evolução contínua como desenvolvedora.
 
 ---
 
