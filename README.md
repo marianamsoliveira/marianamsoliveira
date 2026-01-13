@@ -30,17 +30,23 @@ Busco oportunidades como **Desenvolvedora Júnior ou Trainee**, em modelo remoto
 
 ---
 
-## 📌 Projetos
+## 📌 Projetos (Aplicados)
 
-| Projeto | Status |
-|-------|--------|
-| **Conversor CSV → JSON** | ✅ Concluído |
-| **Jogo da Velha** | ✅ Concluído |
-| **Cifra de César** | ✅ Concluído |
-| **Projeto em Node.js** | 🚧 Em desenvolvimento |
-| **Estudos em JavaScript** | 📘 Em evolução |
+| Projeto | Descrição | Status |
+|------|---------|--------|
+| [Conversor CSV → JSON](https://github.com/marianamsoliveira/projeto-conversor-csv-json) | Conversão e visualização de dados CSV para JSON utilizando JavaScript puro | ✅ Concluído |
+| [Jogo da Velha](https://github.com/marianamsoliveira/jogo-da-velha) | Aplicação para prática de lógica, controle de estado e DOM | ✅ Concluído |
+| [Cifra de César](https://github.com/marianamsoliveira/cifra-de-cesar) | Projeto focado em lógica, strings e estruturação de funções | ✅ Concluído |
 
-> Os projetos concluídos focam na aplicação prática de conceitos estudados, enquanto os projetos em desenvolvimento representam minha evolução contínua como desenvolvedora.
+---
+
+## 📘 Estudos & Aprendizado
+
+| Repositório | Foco de Estudo | Status |
+|-----------|---------------|--------|
+| [JavaScript - Fundamentos](https://github.com/marianamsoliveira) | Variáveis, funções, estruturas de controle e lógica | 🚧 Em andamento |
+| [HTML & CSS - Prática](https://github.com/marianamsoliveira) | Estruturação semântica e estilização | 🚧 Em andamento |
+| [Node.js - Introdução](https://github.com/marianamsoliveira) | Conceitos iniciais de backend com JavaScript | 🧪 Estudo |
 
 ---
 
