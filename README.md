@@ -34,8 +34,12 @@ Busco oportunidades como **Desenvolvedora Júnior ou Trainee**, em modelo remoto
 
 | Projeto | Descrição | Status |
 |------|---------|--------|
+| [Brinquedo por Idade](https://github.com/marianamsoliveira/brinquedo-por-idade) | xxxxxxx | ✅ Concluído |
+| [Sistema de Livraria via Terminal (Node.js)](https://github.com/marianamsoliveira/projeto-livraria) | Catalogação de Livros com CRUD completo, persistência de arquivos .JSON e simulação de Backend | ✅ Concluído |
 | [Conversor CSV → JSON](https://github.com/marianamsoliveira/projeto-conversor-csv-json) | Conversão e visualização de dados CSV para JSON utilizando JavaScript puro | ✅ Concluído |
-| [Sistema de Livraria via Terminal (Node.js)](https://github.com/marianamsoliveira/projeto-livraria) | Catalogação de Livros, com CRUD completo, persistência de arquivos .JSON e pequeno Backend | ✅ Concluído |
+| [Moodelo de documentacão](https://github.com/marianamsoliveira/projeto-responsive-html-css) | xxxxxxx | ✅ Concluído |
+| [Números da Sorte](https://github.com/marianamsoliveira/projeto-numeros-sorte) | xxxxx | ✅ Concluído |
+
 
 ---
 
@@ -43,8 +47,7 @@ Busco oportunidades como **Desenvolvedora Júnior ou Trainee**, em modelo remoto
 
 | Repositório | Foco de Estudo | Status |
 |-----------|---------------|--------|
-| [Jogo da Velha](https://github.com/marianamsoliveira/jogo-da-velha) | Aplicação para prática de lógica, controle de estado e DOM | ✅ Concluído |
-| [Cifra de César](https://github.com/marianamsoliveira/cifra-de-cesar) | Projeto focado em lógica, strings e estruturação de funções | ✅ Concluído |
+| [Ordem dos Livros](https://github.com/marianamsoliveira/projeto-ordem-livros) | xxxxxxxx| ✅ Concluído |
 
 ---
 
